@@ -7,7 +7,7 @@
 
 **A sophisticated, multi-agent AI ecosystem designed for real-time analysis and recommendation of Indian National Stock Exchange (NSE) securities.**
 
-![NSE Stock Research Dashboard Mockup](file:///C:/Users/navee/.gemini/antigravity/brain/5358bc43-3066-4fc9-aa9a-b2a93e1b03db/stock_research_dashboard_mockup_1774788245007.png)
+![NSE Stock Research Dashboard Mockup](https://res.cloudinary.com/deegjxrel/image/upload/v1774796696/stock_research_dashboard_mockup_1774788245007_i8dv4u.jpg)
 
 ---
 
